@@ -57,7 +57,7 @@ nav:
           - TTS: admin/messages/tts.md
       - Endpoints:
           - 3CX
-             - SIP Trunk: admin/endpoints/3cx/siptrunk
+             - SIP Trunk: admin/endpoints/3cx/siptrunk.md
           - Advanced Network Devices:
              - Overview: admin/endpoints/anetd/overview.md
              - Multicast Paging: admin/endpoints/anetd/multicast.md
