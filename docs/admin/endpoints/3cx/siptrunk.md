@@ -8,7 +8,7 @@ Go to `Manage Endpoints` > `+` > `SIP Trunks`.
 
 If 3CX can reach Open Paging Server directly, use `Inbound-Authenticated SIP Trunk`. Set a name and choose the username and password to be used in 3CX.
 
-![](../../../../Pasted%20image%2020261214181744.png)
+![](Pasted%20image%2020261214181744.png)
 
 If 3CX cannot reach Open Paging Server (such as OPS being on-premise while 3CX is in cloud), use a `Outbound-Authenticated SIP Trunk`.  You'll need to fill in information from 3CX here. Refer to the Creating Extension for Trunk in 3CX section.
 ## Creating Trunk in 3CX
@@ -38,11 +38,11 @@ If 3CX cannot reach Open Paging Server directly, you can use an Outbound-Authent
 
 In 3CX, go to `Admin`, `Users`, and create a new user. Name it something like Open Paging Server and assign an extension number. This extension will be what users dial to reach the DISA or other feature.
 
-![](../../../../Pasted%20image%2020261214184545.png)
+![](Pasted%20image%2020261214184545.png)
 
 Click `Save` then go back to the user and select `IP Phone`. Select `I will configure the phone myself` and click `Next`.
 
-![](../../../../Pasted%20image%2020261214184729.png)
+![](Pasted%20image%2020261214184729.png)
 
 Select your on-premise hardware on the same LAN as Open Paging Server, and click `Add Phone`. 
 
@@ -50,7 +50,7 @@ Select your on-premise hardware on the same LAN as Open Paging Server, and click
 
 3CX will now provide you with the information you need to provide to Open Paging Server. Keep this open until you have configured and tested the trunk.
 
-![](../../../../Pasted%20image%2020261214185859.png)
+![](Pasted%20image%2020261214185859.png)
 
 Go back to Open Paging Server.
 

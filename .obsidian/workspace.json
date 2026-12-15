@@ -25,10 +25,10 @@
             "state": {
               "type": "image",
               "state": {
-                "file": "Discord_K7FsQWYCqG 2.png"
+                "file": "docs/admin/endpoints/3cx/Pasted image 20261214185859.png"
               },
               "icon": "lucide-image",
-              "title": "Discord_K7FsQWYCqG 2"
+              "title": "Pasted image 20261214185859"
             }
           }
         ],
@@ -196,20 +196,20 @@
       "bases:Create new base": false
     }
   },
-  "active": "4b6d087fa97f5c15",
+  "active": "700d96059c359fe0",
   "lastOpenFiles": [
+    "docs/admin/endpoints/3cx/Pasted image 20261214185024.png",
+    "docs/admin/endpoints/3cx/Pasted image 20261214184729.png",
+    "docs/admin/endpoints/3cx/Pasted image 20261214184545.png",
+    "docs/admin/endpoints/3cx/Pasted image 20261214181744.png",
+    "Discord_K7FsQWYCqG 2.png",
     "chrome_X0b1RGOUET.png",
     "chrome_umJV0q3qZu.png",
     "docs/admin/endpoints/3cx/chrome_oGa8zPuTao.png",
     "docs/admin/endpoints/3cx/chrome_mPmicGAbaj.png",
     "docs/admin/endpoints/3cx/chrome_L0YU7pJ3Ib.png",
     "docs/admin/endpoints/3cx/chrome_FngrqQM2q2.png",
-    "docs/admin/endpoints/3cx/chrome_f0kNlNT2V3.png",
-    "docs/admin/endpoints/3cx/chrome_ELrsN2F2Gd.png",
-    "docs/admin/endpoints/3cx/chrome_6rfgaOkgWZ.png",
     "docs/admin/endpoints/3cx/siptrunk.md",
-    "Pasted image 20261214185859.png",
-    "Pasted image 20261214185024.png",
     "Learn.md",
     "docs/admin/endpoints/freepbx/connecting.md",
     "docs/admin/endpoints/siptrunks/dialplanextensions.md",
