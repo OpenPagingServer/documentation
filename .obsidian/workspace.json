@@ -25,10 +25,10 @@
             "state": {
               "type": "image",
               "state": {
-                "file": "docs/admin/endpoints/3cx/Pasted image 20261214185859.png"
+                "file": "docs/admin/endpoints/3cx/20261214185859.png"
               },
               "icon": "lucide-image",
-              "title": "Pasted image 20261214185859"
+              "title": "20261214185859"
             }
           }
         ],
@@ -198,19 +198,20 @@
   },
   "active": "700d96059c359fe0",
   "lastOpenFiles": [
-    "docs/admin/endpoints/3cx/Pasted image 20261214185024.png",
-    "docs/admin/endpoints/3cx/Pasted image 20261214184729.png",
-    "docs/admin/endpoints/3cx/Pasted image 20261214184545.png",
-    "docs/admin/endpoints/3cx/Pasted image 20261214181744.png",
-    "Discord_K7FsQWYCqG 2.png",
-    "chrome_X0b1RGOUET.png",
-    "chrome_umJV0q3qZu.png",
-    "docs/admin/endpoints/3cx/chrome_oGa8zPuTao.png",
-    "docs/admin/endpoints/3cx/chrome_mPmicGAbaj.png",
-    "docs/admin/endpoints/3cx/chrome_L0YU7pJ3Ib.png",
-    "docs/admin/endpoints/3cx/chrome_FngrqQM2q2.png",
+    "docs/admin/endpoints/3cx/443.png",
+    "docs/admin/endpoints/3cx/3443.png",
     "docs/admin/endpoints/3cx/siptrunk.md",
+    "README.md",
     "Learn.md",
+    "getting-started.md",
+    "Discord_K7FsQWYCqG 2.png",
+    "Discord_K7FsQWYCqG 1.png",
+    "chrome_umJV0q3qZu.png",
+    "chrome_X0b1RGOUET.png",
+    "docs/admin/endpoints/3cx/20261214185859.png",
+    "docs/admin/endpoints/3cx/344343.png",
+    "docs/admin/endpoints/3cx/20261214184729.png",
+    "docs/admin/endpoints/3cx/chrome_oGa8zPuTao.png",
     "docs/admin/endpoints/freepbx/connecting.md",
     "docs/admin/endpoints/siptrunks/dialplanextensions.md",
     "docs/admin/endpoints/3cx",
@@ -239,8 +240,6 @@
     "docs/admin/sip",
     "docs/admin/endpoints/cisco/enterprise/index.md",
     "docs/admin/endpoints/cisco/3psiplua.md",
-    "docs/developers/debug.md",
-    "docs/admin/login/loginmsg.md",
     "docs/admin/identity",
     "docs/admin/client/chrome",
     "docs/admin/client",
