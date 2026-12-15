@@ -56,7 +56,7 @@ nav:
           - Variables: admin/messages/variables.md
           - TTS: admin/messages/tts.md
       - Endpoints:
-          - 3CX
+          - 3CX:
              - SIP Trunk: admin/endpoints/3cx/siptrunk.md
           - Advanced Network Devices:
              - Overview: admin/endpoints/anetd/overview.md
