@@ -11,17 +11,28 @@
             "id": "19dcc954a0d1d494",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "image",
               "state": {
-                "file": "docs/admin/endpoints/3cx/siptrunk.md",
-                "mode": "source",
-                "source": false
+                "file": "docs/admin/endpoints/3cx/chrome_6rfgaOkgWZ.png"
               },
-              "icon": "lucide-file",
-              "title": "siptrunk"
+              "icon": "lucide-image",
+              "title": "chrome_6rfgaOkgWZ"
+            }
+          },
+          {
+            "id": "4b6d087fa97f5c15",
+            "type": "leaf",
+            "state": {
+              "type": "image",
+              "state": {
+                "file": "Discord_K7FsQWYCqG 2.png"
+              },
+              "icon": "lucide-image",
+              "title": "Discord_K7FsQWYCqG 2"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -55,7 +66,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "permierse",
+                "query": "",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -76,8 +87,7 @@
               "title": "Bookmarks"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
@@ -186,23 +196,23 @@
       "bases:Create new base": false
     }
   },
-  "active": "19dcc954a0d1d494",
+  "active": "4b6d087fa97f5c15",
   "lastOpenFiles": [
-    "chrome_6rfgaOkgWZ.png",
-    "Pasted image 20261214185859.png",
-    "chrome_oGa8zPuTao.png",
-    "Pasted image 20261214185024.png",
-    "chrome_ELrsN2F2Gd.png",
-    "Pasted image 20261214184729.png",
-    "chrome_f0kNlNT2V3.png",
-    "Pasted image 20261214184545.png",
-    "Learn.md",
+    "chrome_X0b1RGOUET.png",
+    "chrome_umJV0q3qZu.png",
+    "docs/admin/endpoints/3cx/chrome_oGa8zPuTao.png",
+    "docs/admin/endpoints/3cx/chrome_mPmicGAbaj.png",
+    "docs/admin/endpoints/3cx/chrome_L0YU7pJ3Ib.png",
+    "docs/admin/endpoints/3cx/chrome_FngrqQM2q2.png",
+    "docs/admin/endpoints/3cx/chrome_f0kNlNT2V3.png",
+    "docs/admin/endpoints/3cx/chrome_ELrsN2F2Gd.png",
+    "docs/admin/endpoints/3cx/chrome_6rfgaOkgWZ.png",
     "docs/admin/endpoints/3cx/siptrunk.md",
+    "Pasted image 20261214185859.png",
+    "Pasted image 20261214185024.png",
+    "Learn.md",
     "docs/admin/endpoints/freepbx/connecting.md",
     "docs/admin/endpoints/siptrunks/dialplanextensions.md",
-    "chrome_L0YU7pJ3Ib.png",
-    "chrome_mPmicGAbaj.png",
-    "chrome_FngrqQM2q2.png",
     "docs/admin/endpoints/3cx",
     "docs/features/messages/creating/tts.md",
     "docs/features/messages/creating/variables.md",

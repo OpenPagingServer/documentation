@@ -18,11 +18,11 @@ In the 3CX web interface, go to `Admin`, `Voice & Chat`, `Add Trunk`. If availab
 Enter your username under `Authentication ID (SIP User ID)` and `Main Trunk Number`. And your password under `Authentication password`. Set the hostname or IP address of Open Paging Server under `Registrar/Server` and `Outbound Proxy`. Unless you are already using SRV DNS records, deselect `Auto discovery`, and enter your SIP port (default 5060).
 Click `Save` when done. 
 
-![](../../../../chrome_FngrqQM2q2.png)
+![](chrome_FngrqQM2q2.png)
 
 Once you click save, you'll be prompted to create an outbound rule. If not go to `Outbound Rules` and click `Add`. Here you will set the prefix for calls to Open Paging Server as well the length. Please note that rules cannot contain * or #. You'll need to use a DISA to access these. If you have more than one server or a cluster, you can add more trunks and add them to the rule. When done click `Save`.
 
-![](../../../../chrome_mPmicGAbaj.png)
+![](chrome_mPmicGAbaj.png)
 
 ## Creating SIP Trunk Dialplan Extensions
 
@@ -30,7 +30,7 @@ Now that you've created your SIP trunk, you'll need to define where incoming cal
 
 You can set a dialed number for live paging, to send a message, go to a DISA, panic button, wake up calls, and more. [dialplanextensions](Learn more about SIP Trunk Dialplan Extensions). Configure each extension you would like to use for your trunk, saving each time.
 
-![](../../../../chrome_L0YU7pJ3Ib.png)
+![](chrome_L0YU7pJ3Ib.png)
 
 ## Creating Extension for Trunk in 3CX (For Outbound-Authenticated SIP Trunk)
 
@@ -46,7 +46,7 @@ Click `Save` then go back to the user and select `IP Phone`. Select `I will conf
 
 Select your on-premise hardware on the same LAN as Open Paging Server, and click `Add Phone`. 
 
-![](../../../../chrome_ELrsN2F2Gd.png)
+![](chrome_ELrsN2F2Gd.png)
 
 3CX will now provide you with the information you need to provide to Open Paging Server. Keep this open until you have configured and tested the trunk.
 
@@ -64,7 +64,7 @@ Under Server in `SIP Server 1`, enter your `Registrar Hostname or IP`. If your u
 
 Under Outbound Proxy, enter your `Outbound Proxy (SBC) Address` if applicable. 
 
-![](../../../../chrome_oGa8zPuTao.png)
+![](chrome_oGa8zPuTao.png)
 
 When done, click `Add`.  The trunk should come online.
 
@@ -72,4 +72,4 @@ To create a DISA, which provides a virtual dial tone when you call  Open Paging 
 
 Under `Extension`, set the extension assigned to Open Paging Server in 3CX, and set the trigger to DISA. And click save.
 
-![](../../../../chrome_6rfgaOkgWZ.png)
+![](chrome_6rfgaOkgWZ.png)
