@@ -7,6 +7,9 @@ Advanced Network Devices IP speakers, clocks, and displays can be configured as 
   Your browser does not support HTML5 video.
 </video>
 
+??+ info "Removing from old server"
+	If you are switching from another platform, you'll need to remove it from the clock before deprecating the old server. Failing to do so may cause it to fail to get it's time/date and may cause it to constantly reboot. See [removingfromoldserver](removingfromoldserver.md) for more info.
+
 Learn how to....
 
 [Setup Multicast Paging](multicast.md){ .md-button .md-button--primary }
