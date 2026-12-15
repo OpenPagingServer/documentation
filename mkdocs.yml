@@ -57,15 +57,16 @@ nav:
           - TTS: admin/messages/tts.md
       - Endpoints:
           - 3CX:
-             - SIP Trunk: admin/endpoints/3cx/siptrunk.md
+             - Connecting via SIP Trunk: admin/endpoints/3cx/siptrunk.md
           - Advanced Network Devices:
              - Overview: admin/endpoints/anetd/overview.md
              - Multicast Paging: admin/endpoints/anetd/multicast.md
              - Visual Text (Scroll): admin/endpoints/anetd/visual.md
           - Asterisk:
-            - Overview: admin/endpoints/asterisk/overview.med
+            - Connecting via SIP Trunk: admin/endpoints/asterisk/siptrunk.md
           - Avaya:
-             - Overview: admin/endpoints/avaya/overview.md
+             - IP Office: 
+                - Connecting via SIP Trunk: admin/endpoints/avaya/overview.md
           - Cisco:
               - Overview: admin/endpoints/cisco/index.md
               - Enterprise (UCM/SEP):
@@ -83,7 +84,7 @@ nav:
           - Discord Webhooks:
               - Overview: admin/endpoints/discordwebhooks/overview.md
           - FreePBX:
-              - Overview: admin/endpoints/freepbx/overview.md
+              - Connecting via SIP Trunk: admin/endpoints/freepbx/siptrunk.md
           - Polycom:
               - Overview: admin/endpoints/polycom/overview.md
 site_dir: /var/www/opsdocs

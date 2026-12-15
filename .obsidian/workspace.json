@@ -23,12 +23,14 @@
             "id": "4b6d087fa97f5c15",
             "type": "leaf",
             "state": {
-              "type": "image",
+              "type": "markdown",
               "state": {
-                "file": "docs/admin/endpoints/3cx/20261214185859.png"
+                "file": "docs/admin/endpoints/freepbx/siptrunk.md",
+                "mode": "source",
+                "source": false
               },
-              "icon": "lucide-image",
-              "title": "20261214185859"
+              "icon": "lucide-file",
+              "title": "siptrunk"
             }
           }
         ],
@@ -91,7 +93,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 497.5
+    "width": 259.5
   },
   "right": {
     "id": "a2db3d9a8050e78d",
@@ -107,7 +109,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "docs/admin/endpoints/cisco/mpp/index.md",
+                "file": "docs/admin/endpoints/freepbx/siptrunk.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -117,7 +119,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Backlinks for index"
+              "title": "Backlinks"
             }
           },
           {
@@ -182,8 +184,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -196,23 +197,25 @@
       "bases:Create new base": false
     }
   },
-  "active": "700d96059c359fe0",
+  "active": "4b6d087fa97f5c15",
   "lastOpenFiles": [
-    "docs/admin/endpoints/3cx/443.png",
-    "docs/admin/endpoints/3cx/3443.png",
+    "docs/admin/endpoints/freepbx/Pasted image 20261215145325.png",
+    "docs/admin/endpoints/freepbx/Pasted image 20261215120520.png",
+    "docs/admin/endpoints/freepbx/siptrunk.md",
+    "Discord_K7FsQWYCqG 2.png",
+    "Discord_K7FsQWYCqG 1.png",
+    "chrome_X0b1RGOUET.png",
+    "chrome_umJV0q3qZu.png",
+    "docs/admin/endpoints/freepbx/Pasted image 20261215120356.png",
+    "docs/admin/endpoints/freepbx/Pasted image 20261215121532.png",
+    "docs/admin/endpoints/freepbx/Pasted image 20261215140914.png",
+    "docs/admin/endpoints/freepbx/Pasted image 20261215114806.png",
+    "docs/admin/endpoints/freepbx/Pasted image 20261215121936.png",
+    "CONTRIBUTING.md",
     "docs/admin/endpoints/3cx/siptrunk.md",
     "README.md",
     "Learn.md",
     "getting-started.md",
-    "Discord_K7FsQWYCqG 2.png",
-    "Discord_K7FsQWYCqG 1.png",
-    "chrome_umJV0q3qZu.png",
-    "chrome_X0b1RGOUET.png",
-    "docs/admin/endpoints/3cx/20261214185859.png",
-    "docs/admin/endpoints/3cx/344343.png",
-    "docs/admin/endpoints/3cx/20261214184729.png",
-    "docs/admin/endpoints/3cx/chrome_oGa8zPuTao.png",
-    "docs/admin/endpoints/freepbx/connecting.md",
     "docs/admin/endpoints/siptrunks/dialplanextensions.md",
     "docs/admin/endpoints/3cx",
     "docs/features/messages/creating/tts.md",
@@ -239,7 +242,6 @@
     "docs/admin/sip/overview.md",
     "docs/admin/sip",
     "docs/admin/endpoints/cisco/enterprise/index.md",
-    "docs/admin/endpoints/cisco/3psiplua.md",
     "docs/admin/identity",
     "docs/admin/client/chrome",
     "docs/admin/client",

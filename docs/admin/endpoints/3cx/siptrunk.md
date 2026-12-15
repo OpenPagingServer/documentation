@@ -1,6 +1,6 @@
 # Trunking 3CX into Open Paging Server
 
-You can use a SIP trunk to dial Open Paging Server from 3CX. If you are using 3CX cloud, your SIP and RTP ports must be open to the internet for full functionally. If these ports cannot be opened, you can use your on-premise SBC via an outbound trunk in Open Paging Server and an extension 3CX configured for a DISA.
+You can use a SIP trunk to dial Open Paging Server from 3CX and send broadcasts from Open Paging Server to calls to phones. If you are using 3CX cloud, your SIP and RTP ports must be open to the internet for full functionally. If these ports cannot be opened, you can use your on-premise SBC via an outbound trunk in Open Paging Server and an extension 3CX configured for a DISA.
 
 ## Creating Trunk in Open Paging Server
 
@@ -30,7 +30,7 @@ Now that you've created your SIP trunk, you'll need to define where incoming cal
 
 You can set a dialed number for live paging, to send a message, go to a DISA, panic button, wake up calls, and more. [dialplanextensions](Learn more about SIP Trunk Dialplan Extensions). Configure each extension you would like to use for your trunk, saving each time.
 
-![](chrome_L0YU7pJ3Ib.png)
+![](chrome_L0YU7pJ3Ib%201.png)
 
 ## Creating Extension for Trunk in 3CX (For Outbound-Authenticated SIP Trunk)
 
@@ -73,3 +73,11 @@ To create a DISA, which provides a virtual dial tone when you call  Open Paging 
 Under `Extension`, set the extension assigned to Open Paging Server in 3CX, and set the trigger to DISA. And click save.
 
 ![](chrome_6rfgaOkgWZ.png)
+
+## Broadcasting from Open Paging Server to 3CX
+
+To send Open Paging Server broadcasts to 3CX phones, you can either use 3CX's built-in paging feature, or call phones directly. 3CX does not pass Alert-Info/Call-Info headers, so you must use the paging code for phones to auto-answer. 3CX can create either SIP/Unicast pages or Multicast Pages. You can also add your phone directly to Open Paging Server if it's supported. 
+
+In 3CX, go to `Admin` > `Dial Codes` and use something like `*9` for paging. You can now either use `*9100` to page only extension 100 for instance, or create ring groups and specify those.
+
+ Go to `Manage Endpoints` > `+` > `SIP Trunks` > `Outbound Dial`. Set the trunk as your 3CX trunk and set your destination. You can either add a Outbound Dial endpoint for each of your extensions then add them to OPS groups, or use 3CX ring groups.
