@@ -11,10 +11,14 @@
             "id": "19dcc954a0d1d494",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "docs/admin/endpoints/Vendor-specific tutorials/freepbx/siptrunk.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "siptrunk"
             }
           }
         ]
@@ -92,6 +96,7 @@
             "state": {
               "type": "backlink",
               "state": {
+                "file": "docs/admin/endpoints/Vendor-specific tutorials/freepbx/siptrunk.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -181,6 +186,9 @@
   },
   "active": "19dcc954a0d1d494",
   "lastOpenFiles": [
+    "docs/admin/endpoints/Vendor-specific tutorials/anetd/removingfromoldserver.md",
+    "docs/admin/endpoints/Vendor-specific tutorials/anetd/overview.md",
+    "docs/admin/endpoints/Vendor-specific tutorials/anetd/visual.md",
     "docs/admin/endpoints/avaya/ipoffice/siptrunk.md",
     "docs/admin/endpoints/Vendor-specific tutorials/anetd/chrome_X0b1RGOUET.png",
     "docs/admin/endpoints/Vendor-specific tutorials/anetd/chrome_umJV0q3qZu.png",
@@ -224,9 +232,6 @@
     "docs/admin/endpoints/Vendor-specific tutorials/avaya/Untitled.md",
     "docs/admin/endpoints/Vendor-specific tutorials/avaya/ipoffice",
     "docs/admin/endpoints/Vendor-specific tutorials/avaya",
-    "docs/admin/endpoints/Vendor-specific tutorials/anetd/removingfromoldserver.md",
-    "docs/admin/endpoints/Vendor-specific tutorials/anetd/visual.md",
-    "docs/admin/endpoints/Vendor-specific tutorials/anetd/overview.md",
     "Untitled 1.canvas",
     "Untitled.canvas"
   ]

@@ -12,7 +12,8 @@ While FreePBX has built-in paging features, Open Paging Server as an advanced fu
 - Using proprietary protocols and devices supported by Open Paging Server
 - Web-based paging
 - Using plugins in Open Paging Server
-
+  
+If you are only using basic SIP-based paging, more than likely the built-in paging module will be sufficient. If you want to use advanced features, compatibly alongside other systems, and a separate and simpler UI for paging, Open Paging Server could be a great fit.
 ## Creating Trunk in Open Paging Server
 
 Go to `Manage Endpoints` > `+` > `SIP Trunks`.

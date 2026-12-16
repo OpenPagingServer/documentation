@@ -6,6 +6,6 @@ Disable auto-registration on your old server and remove the device. Refer to the
 
 ![](chrome_umJV0q3qZu.png)
 
-Once saved, clocks will now always use NTP and default to UTC -0. Go to `Device Settings` > `General` and under Time Settings, set your time zone in parameter `Named Time Zone`. If the device does not have internet access, you can use Open Paging Server as the NTP server. When done click `Save and Apply`.
+Once saved, clocks will now always use NTP and default to UTC -0. Go to `Device Settings` > `General` and under Time Settings, set your time zone in parameter `Named Time Zone`. If the device does not have WAN access, you can use Open Paging Server as the NTP server (if enabled under `System Settings` > `Clock` > `NTP Server`). When done click `Save and Apply`.
 
 ![](chrome_X0b1RGOUET.png)
