@@ -38,6 +38,10 @@ nav:
   - Users:
       - Web:
           - Supported Web Browsers: user/web/supportedbrowsers.md
+          - Dashboard widgets: user/web/dashboard-widgets.md
+      - Account:
+          - Passkeys: user/account/passkeys.md
+          - Notification preferences: user/account/notification-preferences.md
   - Administration:
       - Getting Started:
         - Install:
@@ -47,15 +51,29 @@ nav:
         - First-time setup: admin/gettingstarted/oobe.md
       - Web:
           - Reverse proxies: admin/web/reverseproxy.md
+          - TLS certificates: admin/web/tls-certificates.md
+          - Branding: admin/web/branding.md
+          - Custom fonts: admin/web/custom-fonts.md
       - Identity:
           - User federation: admin/identity/federation.md
           - Single sign-on:  admin/identity/sso.md
+          - Self-registration: admin/identity/self-registration.md
       - Login:
           - Login banner: admin/login/loginmsg.md
-      - Messages:
-          - Variables: admin/messages/variables.md
-          - TTS: admin/messages/tts.md
+          - Guest receiver: admin/login/guest-receiver.md
+      - Users:
+          - Managing users: admin/users/managing-users.md
+          - Roles and permissions: admin/users/roles-and-permissions.md
+      - Groups:
+          - Managing groups: admin/groups/managing-groups.md
+      - SIP:
+          - Trunks: admin/sip/trunks.md
+          - Outbound dial: admin/sip/outbound-dial.md
+          - Transparent mode: admin/sip/transparent-mode.md
       - Endpoints:
+          - Managing endpoints: admin/endpoints/managing-endpoints.md
+          - Endpoint modules: admin/endpoints/endpoint-modules.md
+          - Web widgets: admin/endpoints/web-widgets.md
           - Vendor-specific tutorials:
               - 3CX:
                  - Connecting via SIP Trunk: admin/endpoints/Vendor-specific tutorials/3cx/siptrunk.md
@@ -93,6 +111,50 @@ nav:
               - Yealink:
                   - Overview: admin/endpoints/Vendor-specific tutorials/yealink/overview.md
                   - Setting up Push XML: admin/endpoints/Vendor-specific tutorials/yealink/pushxml.md
+      - Email:
+          - SMTP delivery: admin/email/smtp-delivery.md
+          - Account verification and recovery: admin/email/account-verification-and-recovery.md
+      - Network:
+          - Multicast Gateway: admin/network/multicast-gateway.md
+      - System:
+          - Clock and NTP: admin/system/clock-and-ntp.md
+          - Regional settings: admin/system/regional-settings.md
+          - Sound cards: admin/system/sound-cards.md
+          - Optional analytics: admin/system/optional-analytics.md
+      - Integrations:
+          - API settings: admin/integrations/api-settings.md
+          - Managing plugins: admin/integrations/managing-plugins.md
+  - Features:
+      - Paging:
+          - Live paging: features/paging/live-paging.md
+      - Messages:
+          - Creating messages:
+              - Variables: features/messages/creating/variables.md
+              - TTS: features/messages/creating/tts.md
+              - Markdown formatting: features/messages/creating/markdown-formatting.md
+          - Sending messages:
+              - Saved messages: features/messages/sending/saved-messages.md
+              - Custom messages: features/messages/sending/custom-messages.md
+      - Broadcasts:
+          - Active broadcasts: features/broadcasts/active-broadcasts.md
+          - History and exports: features/broadcasts/history-and-exports.md
+          - Engagement: features/broadcasts/engagement.md
+          - Email delivery: features/broadcasts/email-delivery.md
+      - Bells:
+          - Schedules: features/bells/schedules.md
+          - Bell lists: features/bells/bell-lists.md
+          - Bell groups: features/bells/bell-groups.md
+          - Calendar: features/bells/calendar.md
+      - Calls:
+          - Wake-up calls: features/calls/wake-up-calls.md
+          - Call recordings: features/calls/call-recordings.md
+      - Assets:
+          - Managing media: features/assets/managing-media.md
+  - Developers:
+      - API:
+          - Authentication: developers/api-authentication.md
+          - Message API: developers/message-api.md
+      - Plugin development: developers/plugin-development.md
 site_dir: /var/www/opsdocs
 
 markdown_extensions:
