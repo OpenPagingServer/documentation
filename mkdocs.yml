@@ -56,37 +56,43 @@ nav:
           - Variables: admin/messages/variables.md
           - TTS: admin/messages/tts.md
       - Endpoints:
-          - 3CX:
-             - Connecting via SIP Trunk: admin/endpoints/3cx/siptrunk.md
-          - Advanced Network Devices:
-             - Overview: admin/endpoints/anetd/overview.md
-             - Multicast Paging: admin/endpoints/anetd/multicast.md
-             - Visual Text (Scroll): admin/endpoints/anetd/visual.md
-          - Asterisk:
-            - Connecting via SIP Trunk: admin/endpoints/asterisk/siptrunk.md
-          - Avaya:
-             - IP Office: 
-                - Connecting via SIP Trunk: admin/endpoints/avaya/ipoffice/siptrunk.md
-          - Cisco:
-              - Overview: admin/endpoints/cisco/index.md
-              - Enterprise (UCM/SEP):
-                  - Overview: admin/endpoints/cisco/enterprise/index.md
-                  - Pre-requisites: admin/endpoints/cisco/enterprise/prerequisites.md
-                  - Connecting to CUCM: admin/endpoints/cisco/enterprise/cucm.md
-                  - Manually adding phones: admin/endpoints/cisco/enterprise/createmanual.md
-                  - Managing existing phones: admin/endpoints/cisco/enterprise/managephones.md
-                  - Settings: admin/endpoints/cisco/enterprise/settings.md
-                  - Troubleshooting: admin/endpoints/cisco/enterprise/troubleshooting.md
-              - Multiplatform/SPA (SPA/MPP/3PCC/Webex):
-                  - Overview: admin/endpoints/cisco/mpp/index.md
-                  - Setting up Group Paging: admin/endpoints/cisco/mpp/grouppaging.md
-              - Third-party SIP Devices: admin/endpoints/cisco/3psiplua
-          - Discord Webhooks:
-              - Overview: admin/endpoints/discordwebhooks/overview.md
-          - FreePBX:
-              - Connecting via SIP Trunk: admin/endpoints/freepbx/siptrunk.md
-          - Polycom:
-              - Overview: admin/endpoints/polycom/overview.md
+          - Vendor-specific tutorials:
+              - 3CX:
+                 - Connecting via SIP Trunk: admin/endpoints/Vendor-specific tutorials/3cx/siptrunk.md
+              - Advanced Network Devices:
+                 - Overview: admin/endpoints/Vendor-specific tutorials/anetd/overview.md
+                 - Multicast Paging: admin/endpoints/Vendor-specific tutorials/anetd/multicast.md
+                 - Visual Text (Scroll): admin/endpoints/Vendor-specific tutorials/anetd/visual.md
+                 - Removing from the old server: admin/endpoints/Vendor-specific tutorials/anetd/removingfromoldserver.md
+              - Avaya:
+                 - IP Office:
+                    - Connecting via SIP Trunk: admin/endpoints/Vendor-specific tutorials/avaya/ipoffice/siptrunk.md
+              - Cisco:
+                  - Overview: admin/endpoints/Vendor-specific tutorials/cisco/index.md
+                  - Enterprise (UCM/SEP):
+                      - Overview: admin/endpoints/Vendor-specific tutorials/cisco/enterprise/index.md
+                      - Pre-requisites: admin/endpoints/Vendor-specific tutorials/cisco/enterprise/prerequisites.md
+                      - Connecting to CUCM: admin/endpoints/Vendor-specific tutorials/cisco/enterprise/cucm.md
+                      - Manually adding phones: admin/endpoints/Vendor-specific tutorials/cisco/enterprise/createmanual.md
+                      - Managing existing phones: admin/endpoints/Vendor-specific tutorials/cisco/enterprise/managephones.md
+                      - Settings: admin/endpoints/Vendor-specific tutorials/cisco/enterprise/settings.md
+                      - Troubleshooting: admin/endpoints/Vendor-specific tutorials/cisco/enterprise/troubleshooting.md
+                  - Multiplatform/SPA (SPA/MPP/3PCC/Webex):
+                      - Overview: admin/endpoints/Vendor-specific tutorials/cisco/mpp/index.md
+                      - Setting up Group Paging: admin/endpoints/Vendor-specific tutorials/cisco/mpp/grouppaging.md
+                  - Third-party SIP Devices: admin/endpoints/Vendor-specific tutorials/cisco/3psiplua.md
+              - Discord Webhooks:
+                  - Overview: admin/endpoints/Vendor-specific tutorials/discordwebhooks/overview.md
+              - FreePBX:
+                  - Connecting via SIP Trunk: admin/endpoints/Vendor-specific tutorials/freepbx/siptrunk.md
+              - Polycom:
+                  - Overview: admin/endpoints/Vendor-specific tutorials/polycom/overview.md
+              - SIP Trunks:
+                  - VoIP server compatibility: admin/endpoints/Vendor-specific tutorials/siptrunks/compatibility-server.md
+                  - ITSP provider compatibility: admin/endpoints/Vendor-specific tutorials/siptrunks/compatibility-providers.md
+              - Yealink:
+                  - Overview: admin/endpoints/Vendor-specific tutorials/yealink/overview.md
+                  - Setting up Push XML: admin/endpoints/Vendor-specific tutorials/yealink/pushxml.md
 site_dir: /var/www/opsdocs
 
 markdown_extensions:
