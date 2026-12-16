@@ -50,13 +50,6 @@ When done, click `Submit`, then click `Apply Config`, in the top right corner.
 ![](chrome_h5fOyDWqoJ.png)
 
 ![](Pasted%20image%2020261215120356.png)
-## Creating SIP Trunk Dialplan Extensions
-
-Now that you've created your SIP trunk, you'll need to define where incoming calls to Open Paging Server go. In Open Paging Server, go to `Manage Endpoints` > `+` > `SIP Trunks` > `Dial plan Extension`.
-
-You can set a dialed number for live paging, to send a message, go to a DISA, panic button, wake up calls, and more. [dialplanextensions](Learn more about SIP Trunk Dialplan Extensions). Configure each extension you would like to use for your trunk, saving each time.
-
-![](Pasted%20image%2020261215120520.png)
 
 ## Outbound-Authenticated SIP Trunk
 
@@ -112,6 +105,14 @@ When done, click `Add`.
 To create a DISA, which provides a virtual dial tone when you call  Open Paging Server to be used to dial any dial plan extension, go to `Manage Endpoints` > `+` > `SIP Trunks` > `Dial plan Extension`.
 
 Under `Extension`, set the extension assigned to Open Paging Server in FreePBX, and set the trigger to DISA. And click save.
+
+## Creating SIP Trunk Dial plan Extensions to call from FreePBX to Open Paging Server
+
+Now that you've created your SIP trunk, you'll need to define where incoming calls to Open Paging Server go. In Open Paging Server, go to `Manage Endpoints` > `+` > `SIP Trunks` > `Dial plan Extension`.
+
+You can set a dialed number for live paging, to send a message, go to a DISA, panic button, wake up calls, and more. [dialplanextensions](Learn more about SIP Trunk Dialplan Extensions). Configure each extension you would like to use for your trunk, saving each time.
+
+![](Pasted%20image%2020261215120520.png)
 
 ## Broadcasting from Open Paging Server to FreePBX
 
