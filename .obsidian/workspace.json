@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "docs/admin/endpoints/endpoint-modules.md",
+                "file": "docs/admin/system/clock-and-ntp.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "endpoint-modules"
+              "title": "clock-and-ntp"
             }
           }
         ]
@@ -96,7 +96,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "docs/admin/endpoints/endpoint-modules.md",
+                "file": "docs/admin/system/clock-and-ntp.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -184,10 +184,19 @@
       "bases:Create new base": false
     }
   },
-  "active": "19dcc954a0d1d494",
+  "active": "700d96059c359fe0",
   "lastOpenFiles": [
-    "docs/admin/endpoints/managing-endpoints.md",
+    "docs/admin/endpoints/siptrunks/transparent-mode.md",
+    "docs/admin/endpoints/siptrunks/dialplanextensions.md",
+    "docs/admin/endpoints/siptrunks/outbound-dial.md",
+    "docs/admin/endpoints/siptrunks/compatibility-server.md",
+    "docs/admin/endpoints/siptrunks/compatibility-providers.md",
+    "docs/admin/endpoints/siptrunks",
+    "docs/admin/system/optional-analytics.md",
+    "docs/admin/system/regional-settings.md",
+    "docs/admin/system/sound-cards.md",
     "docs/admin/endpoints/endpoint-modules.md",
+    "docs/admin/endpoints/managing-endpoints.md",
     "docs/admin/endpoints/web-widgets.md",
     "docs/user/web/dashboard-widgets.md",
     "docs/user/web/supportedbrowsers.md",
@@ -207,21 +216,12 @@
     "docs/features/assets",
     "docs/features/calls",
     "docs/features/messages/sending/saved-messages.md",
-    "docs/features/messages/sending/custom-messages.md",
     "docs/features/messages/sending",
-    "docs/features/messages/creating/markdown-formatting.md",
     "docs/features/broadcasts",
-    "docs/features/bells/bell-lists.md",
-    "docs/features/bells/schedules.md",
-    "docs/features/bells/calendar.md",
-    "docs/features/bells/bell-groups.md",
     "docs/features/bells",
-    "docs/features/paging/live-paging.md",
     "docs/features/paging",
-    "docs/developers/plugin-development.md",
     "docs/admin/integrations",
     "docs/admin/network",
-    "docs/admin/system",
     "docs/admin/endpoints/Vendor-specific tutorials/anetd/chrome_X0b1RGOUET.png",
     "docs/admin/endpoints/Vendor-specific tutorials/anetd/chrome_umJV0q3qZu.png",
     "docs/admin/endpoints/Vendor-specific tutorials/freepbx/Pasted image 20261215145325.png",
