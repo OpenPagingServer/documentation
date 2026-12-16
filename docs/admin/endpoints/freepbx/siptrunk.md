@@ -1,4 +1,4 @@
-# Trunking FreePBX into Open Paging Server
+# Connecting FreePBX with Open Paging Server via SIP Trunk
 
 Using a SIP trunk, you can dial Open Paging Server from FreePBX and send Open Paging Server broadcasts to FreePBX registered phones, trunks, or page groups.
 

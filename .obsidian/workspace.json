@@ -25,7 +25,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "docs/admin/endpoints/freepbx/siptrunk.md",
+                "file": "docs/admin/endpoints/3cx/siptrunk.md",
                 "mode": "source",
                 "source": false
               },
@@ -109,7 +109,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "docs/admin/endpoints/freepbx/siptrunk.md",
+                "file": "docs/admin/endpoints/3cx/siptrunk.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -199,9 +199,14 @@
   },
   "active": "4b6d087fa97f5c15",
   "lastOpenFiles": [
+    "docs/admin/endpoints/avaya/ipoffice/siptrunk.md",
+    "docs/admin/endpoints/3cx/siptrunk.md",
+    "docs/admin/endpoints/freepbx/siptrunk.md",
+    "docs/admin/endpoints/avaya/Untitled.md",
+    "docs/admin/endpoints/avaya/ipoffice/overview.md",
+    "docs/admin/endpoints/avaya/ipoffice",
     "docs/admin/endpoints/freepbx/Pasted image 20261215145325.png",
     "docs/admin/endpoints/freepbx/Pasted image 20261215120520.png",
-    "docs/admin/endpoints/freepbx/siptrunk.md",
     "Discord_K7FsQWYCqG 2.png",
     "Discord_K7FsQWYCqG 1.png",
     "chrome_X0b1RGOUET.png",
@@ -210,9 +215,7 @@
     "docs/admin/endpoints/freepbx/Pasted image 20261215121532.png",
     "docs/admin/endpoints/freepbx/Pasted image 20261215140914.png",
     "docs/admin/endpoints/freepbx/Pasted image 20261215114806.png",
-    "docs/admin/endpoints/freepbx/Pasted image 20261215121936.png",
     "CONTRIBUTING.md",
-    "docs/admin/endpoints/3cx/siptrunk.md",
     "README.md",
     "Learn.md",
     "getting-started.md",
@@ -238,13 +241,9 @@
     "docs/admin/endpoints/cisco/enterprise/settings.md",
     "docs/admin/endpoints/cisco/enterprise/Untitled",
     "docs/admin/endpoints/cisco/enterprise/prerequisites.md",
-    "docs/admin/sip/platform.md",
-    "docs/admin/sip/overview.md",
     "docs/admin/sip",
-    "docs/admin/endpoints/cisco/enterprise/index.md",
     "docs/admin/identity",
     "docs/admin/client/chrome",
-    "docs/admin/client",
     "Untitled 1.canvas",
     "Untitled.canvas"
   ]

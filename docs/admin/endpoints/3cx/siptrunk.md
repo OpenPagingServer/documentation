@@ -1,4 +1,4 @@
-# Trunking 3CX into Open Paging Server
+# Connecting 3CX with Open Paging Server using SIP Trunk
 
 You can use a SIP trunk to dial Open Paging Server from 3CX and send broadcasts from Open Paging Server to calls to phones. If you are using 3CX cloud, your SIP and RTP ports must be open to the internet for full functionally. If these ports cannot be opened, you can use your on-premise SBC via an outbound trunk in Open Paging Server and an extension 3CX configured for a DISA.
 
