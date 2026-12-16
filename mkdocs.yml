@@ -66,7 +66,7 @@ nav:
             - Connecting via SIP Trunk: admin/endpoints/asterisk/siptrunk.md
           - Avaya:
              - IP Office: 
-                - Connecting via SIP Trunk: admin/endpoints/avaya/siptrunk.md
+                - Connecting via SIP Trunk: admin/endpoints/avaya/ipoffice/siptrunk.md
           - Cisco:
               - Overview: admin/endpoints/cisco/index.md
               - Enterprise (UCM/SEP):
