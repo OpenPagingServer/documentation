@@ -1,5 +1,9 @@
 # Connecting FreePBX with Open Paging Server via SIP Trunk
 
+!!! info
+    This tutorial also applies to FreePBX forks. Including PBXact, RasPBX, IncrediblePBX, TangoPBX.
+
+
 Using a SIP trunk, you can dial Open Paging Server from FreePBX and send Open Paging Server broadcasts to FreePBX registered phones, trunks, or page groups.
 
 ## Why use Open Paging Server with FreePBX

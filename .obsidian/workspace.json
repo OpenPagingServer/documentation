@@ -11,17 +11,30 @@
             "id": "19dcc954a0d1d494",
             "type": "leaf",
             "state": {
+              "type": "image",
+              "state": {
+                "file": "docs/admin/endpoints/3cx/chrome_6rfgaOkgWZ.png"
+              },
+              "icon": "lucide-image",
+              "title": "chrome_6rfgaOkgWZ"
+            }
+          },
+          {
+            "id": "4b6d087fa97f5c15",
+            "type": "leaf",
+            "state": {
               "type": "markdown",
               "state": {
-                "file": "docs/admin/system/clock-and-ntp.md",
+                "file": "docs/admin/endpoints/Vendor-specific tutorials/freepbx/siptrunk.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "clock-and-ntp"
+              "title": "siptrunk"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -96,7 +109,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "docs/admin/system/clock-and-ntp.md",
+                "file": "docs/admin/endpoints/Vendor-specific tutorials/freepbx/siptrunk.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -184,54 +197,53 @@
       "bases:Create new base": false
     }
   },
-  "active": "700d96059c359fe0",
+  "active": "4b6d087fa97f5c15",
   "lastOpenFiles": [
-    "docs/admin/endpoints/siptrunks/transparent-mode.md",
-    "docs/admin/endpoints/siptrunks/dialplanextensions.md",
-    "docs/admin/endpoints/siptrunks/outbound-dial.md",
-    "docs/admin/endpoints/siptrunks/compatibility-server.md",
-    "docs/admin/endpoints/siptrunks/compatibility-providers.md",
-    "docs/admin/endpoints/siptrunks",
-    "docs/admin/system/optional-analytics.md",
-    "docs/admin/system/regional-settings.md",
     "docs/admin/system/sound-cards.md",
-    "docs/admin/endpoints/endpoint-modules.md",
-    "docs/admin/endpoints/managing-endpoints.md",
+    "docs/admin/login/guest-receiver.md",
+    "docs/admin/login/loginpagewithbanner.png",
+    "docs/admin/login/loginmsg.md",
+    "docs/admin/gettingstarted/install/linux.md",
+    "docs/admin/gettingstarted/install/linux-man.md",
     "docs/admin/endpoints/web-widgets.md",
-    "docs/user/web/dashboard-widgets.md",
-    "docs/user/web/supportedbrowsers.md",
-    "docs/features/broadcasts/email-delivery.md",
-    "docs/features/broadcasts/history-and-exports.md",
-    "docs/features/broadcasts/engagement.md",
-    "docs/features/broadcasts/active-broadcasts.md",
-    "docs/features/calls/call-recordings.md",
-    "docs/features/calls/wake-up-calls.md",
-    "docs/admin/email/smtp-delivery.md",
+    "docs/admin/client/chrome/overview.md",
     "docs/admin/email/account-verification-and-recovery.md",
-    "docs/admin/endpoints/Vendor-specific tutorials/freepbx/siptrunk.md",
-    "docs/user/account/notification-preferences.md",
+    "docs/admin/endpoints/siptrunks/outbound-dial.md",
+    "docs/admin/endpoints/siptrunks/compatibility-providers.md",
+    "docs/admin/sip/platform.md",
+    "docs/admin/sip/trunks.md",
+    "docs/admin/sip/overview.md",
+    "docs/admin/integrations/api-settings.md",
+    "docs/admin/integrations/managing-plugins.md",
+    "docs/admin/identity/sso.md",
+    "docs/admin/identity/self-registration.md",
+    "docs/admin/identity/federation.md",
+    "docs/admin/login/captcha.md",
+    "docs/user/web/dashboard-widgets.md",
     "docs/user/account/passkeys.md",
+    "docs/user/account/notification-preferences.md",
     "docs/user/account",
-    "docs/features/assets/managing-media.md",
-    "docs/features/assets",
-    "docs/features/calls",
+    "docs/features/paging/live-paging.md",
+    "docs/features/paging",
     "docs/features/messages/sending/saved-messages.md",
+    "docs/features/messages/sending/custom-messages.md",
     "docs/features/messages/sending",
+    "docs/features/calls",
     "docs/features/broadcasts",
     "docs/features/bells",
-    "docs/features/paging",
-    "docs/admin/integrations",
+    "docs/features/assets",
+    "docs/admin/users",
+    "docs/admin/system",
     "docs/admin/network",
-    "docs/admin/endpoints/Vendor-specific tutorials/anetd/chrome_X0b1RGOUET.png",
-    "docs/admin/endpoints/Vendor-specific tutorials/anetd/chrome_umJV0q3qZu.png",
-    "docs/admin/endpoints/Vendor-specific tutorials/freepbx/Pasted image 20261215145325.png",
-    "docs/admin/endpoints/Vendor-specific tutorials/freepbx/Pasted image 20261215140914.png",
-    "docs/admin/endpoints/Vendor-specific tutorials/freepbx/Pasted image 20261215120356.png",
     "docs/admin/endpoints/Vendor-specific tutorials/freepbx/Pasted image 20261215121936.png",
     "docs/admin/endpoints/Vendor-specific tutorials/freepbx/Pasted image 20261215121532.png",
+    "docs/admin/endpoints/Vendor-specific tutorials/freepbx/Pasted image 20261215145325.png",
+    "docs/admin/endpoints/Vendor-specific tutorials/freepbx/Pasted image 20261215140914.png",
     "docs/admin/endpoints/Vendor-specific tutorials/freepbx/Pasted image 20261215120520.png",
+    "docs/admin/endpoints/Vendor-specific tutorials/freepbx/Pasted image 20261215120356.png",
     "docs/admin/endpoints/Vendor-specific tutorials/freepbx/Pasted image 20261215114806.png",
     "docs/admin/endpoints/Vendor-specific tutorials/freepbx/Pasted image 20261215114326.png",
+    "docs/admin/endpoints/Vendor-specific tutorials/freepbx/chrome_kziyMh4ONa.png",
     "Untitled 1.canvas",
     "Untitled.canvas"
   ]
