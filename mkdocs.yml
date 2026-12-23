@@ -39,9 +39,12 @@ nav:
       - Web:
           - Supported Web Browsers: user/web/supportedbrowsers.md
           - Dashboard widgets: user/web/dashboard-widgets.md
+          - Quick actions: user/web/quick-actions.md
+          - Dashboard feeds: user/web/dashboard-feeds.md
       - Account:
           - Passkeys: user/account/passkeys.md
           - Notification preferences: user/account/notification-preferences.md
+          - Appearance: user/account/appearance.md
   - Administration:
       - Getting Started:
         - Install:
@@ -54,6 +57,7 @@ nav:
           - TLS certificates: admin/web/tls-certificates.md
           - Branding: admin/web/branding.md
           - Custom fonts: admin/web/custom-fonts.md
+          - Chrome extension: admin/client/chrome/overview.md
       - Identity:
           - User federation: admin/identity/federation.md
           - Single sign-on:  admin/identity/sso.md
@@ -61,6 +65,7 @@ nav:
       - Login:
           - Login banner: admin/login/loginmsg.md
           - Guest receiver: admin/login/guest-receiver.md
+          - CAPTCHA: admin/login/captcha.md
       - Users:
           - Managing users: admin/users/managing-users.md
           - Roles and permissions: admin/users/roles-and-permissions.md
@@ -68,10 +73,28 @@ nav:
           - Managing groups: admin/groups/managing-groups.md
       - SIP:
           - Trunks: admin/sip/trunks.md
+          - SIP settings: admin/sip/overview.md
+          - Platform-specific optimizations: admin/sip/platform.md
+          - SIP over TLS: admin/sip/tls.md
+          - NAT and direct media: admin/sip/nat-and-direct-media.md
+          - Music on hold: admin/sip/music-on-hold.md
+          - Dialplan extensions: admin/endpoints/siptrunks/dialplanextensions.md
+          - Partitions: admin/sip/partitions.md
+          - Outbound routes: admin/sip/outbound-routes.md
+          - SIP triggers: admin/sip/triggers.md
+          - Direct inward system access (DISA): admin/sip/disa.md
       - Endpoints:
           - Managing endpoints: admin/endpoints/managing-endpoints.md
           - Endpoint modules: admin/endpoints/endpoint-modules.md
           - Web widgets: admin/endpoints/web-widgets.md
+          - SIP speakers and intercoms: admin/endpoints/sip-speakers.md
+          - SIP consoles: admin/endpoints/sip-consoles.md
+          - SIP ATAs: admin/endpoints/sip-atas.md
+          - Phone provisioning: admin/endpoints/phone-provisioning.md
+          - Phone keys and busy lamp fields (BLF): admin/endpoints/phone-keys.md
+          - Multicast RTP input and output: admin/endpoints/multicast-rtp.md
+          - HTTP requests: admin/endpoints/http-requests.md
+          - Service monitors: admin/endpoints/service-monitors.md
           - SIP Trunks:
               - Outbound dial: admin/endpoints/siptrunks/outbound-dial.md
               - Transparent mode: admin/endpoints/siptrunks/transparent-mode.md
@@ -104,6 +127,7 @@ nav:
                   - Third-party SIP Devices: admin/endpoints/Vendor-specific tutorials/cisco/3psiplua.md
               - Discord Webhooks:
                   - Overview: admin/endpoints/Vendor-specific tutorials/discordwebhooks/overview.md
+                  - Adding a webhook: admin/endpoints/Vendor-specific tutorials/discordwebhooks/adding.md
               - FreePBX:
                   - Connecting via SIP Trunk: admin/endpoints/Vendor-specific tutorials/freepbx/siptrunk.md
               - Polycom:
@@ -121,33 +145,43 @@ nav:
           - Regional settings: admin/system/regional-settings.md
           - Sound cards: admin/system/sound-cards.md
           - Optional analytics: admin/system/optional-analytics.md
+          - Optional features: admin/system/optional-features.md
+          - System policies: admin/system/policies.md
       - Integrations:
           - API settings: admin/integrations/api-settings.md
           - Managing plugins: admin/integrations/managing-plugins.md
   - Features:
       - Paging:
           - Live paging: features/paging/live-paging.md
+          - Intercom: features/paging/intercom.md
+          - Panic calls: features/paging/panic.md
       - Messages:
           - Creating messages:
               - Variables: features/messages/creating/variables.md
               - TTS: features/messages/creating/tts.md
               - Markdown formatting: features/messages/creating/markdown-formatting.md
+              - Message responses: features/messages/creating/responses.md
           - Sending messages:
               - Saved messages: features/messages/sending/saved-messages.md
               - Custom messages: features/messages/sending/custom-messages.md
+              - Review and delivery status: features/messages/sending/review-and-status.md
       - Broadcasts:
           - Active broadcasts: features/broadcasts/active-broadcasts.md
+          - Scheduled broadcasts: features/broadcasts/scheduled-broadcasts.md
           - History and exports: features/broadcasts/history-and-exports.md
           - Engagement: features/broadcasts/engagement.md
           - Email delivery: features/broadcasts/email-delivery.md
       - Bells:
           - Schedules: features/bells/schedules.md
           - Bell lists: features/bells/bell-lists.md
+          - Schedule preferences: features/bells/preferences.md
+          - Manual bells: features/bells/manual-bells.md
           - Bell groups: features/bells/bell-groups.md
           - Calendar: features/bells/calendar.md
       - Calls:
           - Wake-up calls: features/calls/wake-up-calls.md
           - Call recordings: features/calls/call-recordings.md
+          - Call detail records: features/calls/call-detail-records.md
       - Assets:
           - Managing media: features/assets/managing-media.md
   - Developers:
@@ -155,6 +189,7 @@ nav:
           - Authentication: developers/api-authentication.md
           - Message API: developers/message-api.md
       - Plugin development: developers/plugin-development.md
+      - Debug mode: developers/debug.md
 site_dir: /var/www/opsdocs
 
 markdown_extensions:

@@ -25,12 +25,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "docs/admin/endpoints/Vendor-specific tutorials/freepbx/siptrunk.md",
+                "file": "docs/admin/endpoints/multicast-rtp.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "siptrunk"
+              "title": "multicast-rtp"
             }
           }
         ],
@@ -109,7 +109,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "docs/admin/endpoints/Vendor-specific tutorials/freepbx/siptrunk.md",
+                "file": "docs/admin/endpoints/multicast-rtp.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -128,12 +128,12 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "docs/admin/endpoints/cisco/mpp/index.md",
+                "file": "docs/admin/endpoints/multicast-rtp.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
               "icon": "links-going-out",
-              "title": "Outgoing links from index"
+              "title": "Outgoing links"
             }
           },
           {
@@ -199,42 +199,44 @@
   },
   "active": "4b6d087fa97f5c15",
   "lastOpenFiles": [
-    "docs/admin/system/sound-cards.md",
-    "docs/admin/login/guest-receiver.md",
-    "docs/admin/login/loginpagewithbanner.png",
-    "docs/admin/login/loginmsg.md",
-    "docs/admin/gettingstarted/install/linux.md",
-    "docs/admin/gettingstarted/install/linux-man.md",
-    "docs/admin/endpoints/web-widgets.md",
-    "docs/admin/client/chrome/overview.md",
-    "docs/admin/email/account-verification-and-recovery.md",
-    "docs/admin/endpoints/siptrunks/outbound-dial.md",
-    "docs/admin/endpoints/siptrunks/compatibility-providers.md",
-    "docs/admin/sip/platform.md",
-    "docs/admin/sip/trunks.md",
-    "docs/admin/sip/overview.md",
-    "docs/admin/integrations/api-settings.md",
-    "docs/admin/integrations/managing-plugins.md",
-    "docs/admin/identity/sso.md",
-    "docs/admin/identity/self-registration.md",
+    "docs/admin/howto/pagingtones.md",
+    "docs/introduction/whatis.md",
+    "docs/admin/howto",
+    "docs/forbusiness/hardwarevendors.md",
+    "docs/forbusiness/welcome.md",
+    "docs/community/forums.md",
+    "docs/demo/index.md",
+    "docs/assets/images/logo.png",
+    "docs/admin/endpoints/Vendor-specific tutorials/sangoma/d-series",
+    "docs/admin/endpoints/Vendor-specific tutorials/sangoma",
     "docs/admin/identity/federation.md",
-    "docs/admin/login/captcha.md",
-    "docs/user/web/dashboard-widgets.md",
-    "docs/user/account/passkeys.md",
-    "docs/user/account/notification-preferences.md",
+    "docs/admin/identity/self-registration.md",
+    "docs/admin/endpoints/managing-endpoints.md",
+    "docs/admin/endpoints/endpoint-modules.md",
+    "docs/admin/endpoints/http-requests.md",
+    "docs/admin/endpoints/multicast-rtp.md",
+    "docs/admin/endpoints/phone-keys.md",
+    "docs/admin/endpoints/phone-provisioning.md",
+    "docs/admin/endpoints/service-monitors.md",
+    "docs/admin/endpoints/sip-atas.md",
+    "docs/admin/endpoints/sip-consoles.md",
+    "docs/admin/endpoints/sip-speakers.md",
+    "docs/admin/sip/music-on-hold.md",
+    "docs/admin/sip/nat-and-direct-media.md",
+    "docs/admin/sip/partitions.md",
+    "docs/admin/sip/platform.md",
+    "docs/admin/sip/triggers.md",
+    "docs/admin/sip/tls.md",
+    "docs/admin/sip/outbound-routes.md",
+    "docs/admin/endpoints/siptrunks/transparent-mode.md",
+    "docs/admin/login/loginpagewithbanner.png",
     "docs/user/account",
-    "docs/features/paging/live-paging.md",
     "docs/features/paging",
-    "docs/features/messages/sending/saved-messages.md",
-    "docs/features/messages/sending/custom-messages.md",
     "docs/features/messages/sending",
     "docs/features/calls",
     "docs/features/broadcasts",
     "docs/features/bells",
     "docs/features/assets",
-    "docs/admin/users",
-    "docs/admin/system",
-    "docs/admin/network",
     "docs/admin/endpoints/Vendor-specific tutorials/freepbx/Pasted image 20261215121936.png",
     "docs/admin/endpoints/Vendor-specific tutorials/freepbx/Pasted image 20261215121532.png",
     "docs/admin/endpoints/Vendor-specific tutorials/freepbx/Pasted image 20261215145325.png",
@@ -243,7 +245,6 @@
     "docs/admin/endpoints/Vendor-specific tutorials/freepbx/Pasted image 20261215120356.png",
     "docs/admin/endpoints/Vendor-specific tutorials/freepbx/Pasted image 20261215114806.png",
     "docs/admin/endpoints/Vendor-specific tutorials/freepbx/Pasted image 20261215114326.png",
-    "docs/admin/endpoints/Vendor-specific tutorials/freepbx/chrome_kziyMh4ONa.png",
     "Untitled 1.canvas",
     "Untitled.canvas"
   ]
