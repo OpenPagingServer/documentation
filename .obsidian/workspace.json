@@ -23,18 +23,74 @@
             "id": "4b6d087fa97f5c15",
             "type": "leaf",
             "state": {
+              "type": "image",
+              "state": {
+                "file": "docs/admin/endpoints/Vendor-specific tutorials/grandstream/ucm/Pasted image 20261226234624.png"
+              },
+              "icon": "lucide-image",
+              "title": "Pasted image 20261226234624"
+            }
+          },
+          {
+            "id": "1ac82e459e48bb79",
+            "type": "leaf",
+            "state": {
+              "type": "image",
+              "state": {
+                "file": "docs/admin/endpoints/Vendor-specific tutorials/grandstream/ucm/chrome_xgkYpOqkXo.png"
+              },
+              "icon": "lucide-image",
+              "title": "chrome_xgkYpOqkXo"
+            }
+          },
+          {
+            "id": "fb0d6046d7264762",
+            "type": "leaf",
+            "state": {
+              "type": "image",
+              "state": {
+                "file": "docs/admin/endpoints/Vendor-specific tutorials/grandstream/ucm/Pasted image 20261226234624.png"
+              },
+              "icon": "lucide-image",
+              "title": "Pasted image 20261226234624"
+            }
+          },
+          {
+            "id": "c0ff622819529acf",
+            "type": "leaf",
+            "state": {
               "type": "markdown",
               "state": {
-                "file": "docs/features/messages/creating/markdown-formatting.md",
+                "file": "getting-started.md",
                 "mode": "source",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "markdown-formatting"
+              "title": "getting-started"
+            }
+          },
+          {
+            "id": "2664c5fd9c32a46d",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "docs/admin/endpoints/Vendor-specific tutorials/grandstream/ucm/siptrunk.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "siptrunk"
             }
           }
         ],
-        "currentTab": 1
+        "currentTab": 5
       }
     ],
     "direction": "vertical"
@@ -109,7 +165,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "docs/features/messages/creating/markdown-formatting.md",
+                "file": "docs/admin/endpoints/Vendor-specific tutorials/grandstream/ucm/siptrunk.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -197,15 +253,32 @@
       "bases:Create new base": false
     }
   },
-  "active": "4b6d087fa97f5c15",
+  "active": "2664c5fd9c32a46d",
   "lastOpenFiles": [
+    "docs/admin/endpoints/Vendor-specific tutorials/grandstream/ucm/Pasted image 20261226234624.png",
+    "docs/admin/endpoints/Vendor-specific tutorials/grandstream/ucm/chrome_xgkYpOqkXo.png",
+    "getting-started.md",
+    "Learn.md",
+    "docs/admin/endpoints/Vendor-specific tutorials/grandstream/ucm/chrome_Br0u3RLvYO.png",
+    "Discord_K7FsQWYCqG 2.png",
+    "Discord_K7FsQWYCqG 1.png",
+    "CONTRIBUTING.md",
+    "docs/admin/endpoints/Vendor-specific tutorials/grandstream/ucm/siptrunk.md",
+    "docs/admin/endpoints/Vendor-specific tutorials/freepbx/siptrunk.md",
+    "docs/admin/endpoints/Vendor-specific tutorials/grandstream/ucm/Pasted image 20261226234800.png",
+    "docs/admin/endpoints/Vendor-specific tutorials/3cx/siptrunk.md",
+    "docs/admin/endpoints/Vendor-specific tutorials/3cx/chrome_6rfgaOkgWZ.png",
+    "docs/admin/endpoints/service-monitors.md",
+    "docs/admin/endpoints/Vendor-specific tutorials/grandstream/ucm.md",
+    "docs/admin/endpoints/Vendor-specific tutorials/grandstream/ucm",
+    "docs/admin/endpoints/Vendor-specific tutorials/grandstream",
+    "docs/features/messages/creating/markdown-formatting.md",
     "docs/features/messages/creating/variables.md",
     "docs/admin/endpoints/sip-consoles.md",
     "docs/admin/endpoints/endpoint-modules.md",
     "docs/admin/endpoints/managing-endpoints.md",
     "docs/admin/endpoints/multicast-rtp.md",
     "docs/admin/endpoints/phone-keys.md",
-    "docs/admin/endpoints/service-monitors.md",
     "docs/admin/endpoints/phone-provisioning.md",
     "docs/admin/endpoints/http-requests.md",
     "docs/admin/endpoints/sip-atas.md",
@@ -220,31 +293,13 @@
     "docs/admin/endpoints/Vendor-specific tutorials/sangoma/d-series",
     "docs/admin/endpoints/Vendor-specific tutorials/sangoma",
     "docs/admin/identity/federation.md",
-    "docs/admin/identity/self-registration.md",
-    "docs/admin/endpoints/sip-speakers.md",
-    "docs/admin/sip/music-on-hold.md",
-    "docs/admin/sip/nat-and-direct-media.md",
-    "docs/admin/sip/partitions.md",
-    "docs/admin/sip/platform.md",
-    "docs/admin/sip/triggers.md",
-    "docs/admin/sip/tls.md",
-    "docs/admin/sip/outbound-routes.md",
     "docs/admin/login/loginpagewithbanner.png",
     "docs/user/account",
     "docs/features/paging",
     "docs/features/messages/sending",
     "docs/features/calls",
     "docs/features/broadcasts",
-    "docs/features/bells",
-    "docs/features/assets",
     "docs/admin/endpoints/Vendor-specific tutorials/freepbx/Pasted image 20261215121936.png",
-    "docs/admin/endpoints/Vendor-specific tutorials/freepbx/Pasted image 20261215121532.png",
-    "docs/admin/endpoints/Vendor-specific tutorials/freepbx/Pasted image 20261215145325.png",
-    "docs/admin/endpoints/Vendor-specific tutorials/freepbx/Pasted image 20261215140914.png",
-    "docs/admin/endpoints/Vendor-specific tutorials/freepbx/Pasted image 20261215120520.png",
-    "docs/admin/endpoints/Vendor-specific tutorials/freepbx/Pasted image 20261215120356.png",
-    "docs/admin/endpoints/Vendor-specific tutorials/freepbx/Pasted image 20261215114806.png",
-    "docs/admin/endpoints/Vendor-specific tutorials/freepbx/Pasted image 20261215114326.png",
     "Untitled 1.canvas",
     "Untitled.canvas"
   ]
