@@ -19,7 +19,7 @@ Open Paging Sever includes a default set of everyday variables. Input endpoints/
 
 `${api}` allows text from an external source to be loaded. Insert a URL as the parameter. A plain text response is expected.
 
-Example: `${api:https://api.doeuniversity.edu/tempature/performingartscenter/roof}`
+Example: `${api:https://api.johndoeuniversity.org/tempature/footballfield}`
 
 Local, private, and loopback IP addresses are blocked by default for security. Even when using DNS name resolution. To allow these, insert ``OPS_MESSAGE_VARIABLE_API_ALLOW_PRIVATE=true`` into .env and restart Open Paging Server.
 
