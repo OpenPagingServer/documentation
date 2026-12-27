@@ -132,7 +132,7 @@ nav:
                   - Connecting via SIP Trunk: admin/endpoints/Vendor-specific tutorials/freepbx/siptrunk.md
               - Grandstream:
                   - UCM IP-PBX:
-                    - Connecting via SIP Trunk: admin/endpoints/Vendor-specific tutorials/grandstream/siptrunk.md
+                    - Connecting via SIP Trunk: admin/endpoints/Vendor-specific tutorials/grandstream/ucm/siptrunk.md
               - Polycom:
                   - Overview: admin/endpoints/Vendor-specific tutorials/polycom/overview.md
               - Yealink:
