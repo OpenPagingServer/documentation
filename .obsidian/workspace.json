@@ -78,7 +78,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "docs/admin/endpoints/Vendor-specific tutorials/sangoma/epmmulticast.md",
+                "file": "docs/admin/endpoints/Vendor-specific tutorials/grandstream/ucm/siptrunk.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -86,7 +86,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "epmmulticast"
+              "title": "siptrunk"
             }
           }
         ],
@@ -165,7 +165,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "docs/admin/endpoints/Vendor-specific tutorials/sangoma/epmmulticast.md",
+                "file": "docs/admin/endpoints/Vendor-specific tutorials/grandstream/ucm/siptrunk.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -255,10 +255,10 @@
   },
   "active": "2664c5fd9c32a46d",
   "lastOpenFiles": [
+    "docs/admin/endpoints/Vendor-specific tutorials/sangoma/epmmulticast.md",
     "docs/admin/endpoints/Vendor-specific tutorials/yealink/pushxml.md",
     "docs/admin/endpoints/Vendor-specific tutorials/yealink/overview.md",
     "docs/admin/endpoints/Vendor-specific tutorials/sangoma/mulitcast.md",
-    "docs/admin/endpoints/Vendor-specific tutorials/sangoma/epmmulticast.md",
     "docs/admin/endpoints/endpoint-modules.md",
     "docs/admin/endpoints/Vendor-specific tutorials/sangoma/chrome_7gaJv1iGxC.png",
     "docs/admin/endpoints/Vendor-specific tutorials/sangoma/chrome_qqAfVYPBq9.png",

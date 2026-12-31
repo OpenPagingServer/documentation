@@ -119,6 +119,6 @@ If you would like to send audio directly from Open Paging Server to the phones, 
 
 ## Troubleshooting
 
-## Phones ring but don't answer in paging groups
+### Phones ring but don't answer in paging groups
 
 In some Grandstream phones, you may need to enable auto-answer on Intercom Call-Info header.
