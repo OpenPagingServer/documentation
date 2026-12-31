@@ -78,7 +78,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "docs/admin/endpoints/Vendor-specific tutorials/grandstream/ucm/siptrunk.md",
+                "file": "docs/community/forums.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -86,7 +86,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "siptrunk"
+              "title": "forums"
             }
           }
         ],
@@ -165,7 +165,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "docs/admin/endpoints/Vendor-specific tutorials/grandstream/ucm/siptrunk.md",
+                "file": "docs/community/forums.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -255,6 +255,23 @@
   },
   "active": "2664c5fd9c32a46d",
   "lastOpenFiles": [
+    "docs/admin/endpoints/Vendor-specific tutorials/anetd/removingfromoldserver.md",
+    "docs/admin/endpoints/Vendor-specific tutorials/anetd/overview.md",
+    "docs/admin/endpoints/Vendor-specific tutorials/anetd/multicast.md",
+    "docs/admin/endpoints/Vendor-specific tutorials/anetd/Demo.mp4",
+    "docs/admin/endpoints/Vendor-specific tutorials/anetd/chrome_X0b1RGOUET.png",
+    "docs/admin/endpoints/Vendor-specific tutorials/3cx/443.png",
+    "docs/admin/identity/self-registration.md",
+    "docs/admin/identity/federation.md",
+    "docs/admin/integrations/api-settings.md",
+    "docs/admin/network/multicast-gateway.md",
+    "docs/admin/sip/partitions.md",
+    "docs/admin/sip/platform.md",
+    "docs/admin/sip/tls.md",
+    "docs/admin/sip/trunks.md",
+    "docs/admin/sip/triggers.md",
+    "docs/admin/sip/music-on-hold.md",
+    "docs/admin/endpoints/Vendor-specific tutorials/grandstream/ucm/siptrunk.md",
     "docs/admin/endpoints/Vendor-specific tutorials/sangoma/epmmulticast.md",
     "docs/admin/endpoints/Vendor-specific tutorials/yealink/pushxml.md",
     "docs/admin/endpoints/Vendor-specific tutorials/yealink/overview.md",
@@ -267,7 +284,6 @@
     "docs/admin/endpoints/Vendor-specific tutorials/Untitled.md",
     "docs/admin/endpoints/Vendor-specific tutorials/sangoma",
     "docs/admin/endpoints/Vendor-specific tutorials/freepbx/chrome_2bKT08zGlE.png",
-    "docs/admin/endpoints/Vendor-specific tutorials/grandstream/ucm/siptrunk.md",
     "docs/admin/endpoints/Vendor-specific tutorials/grandstream/ucm/Pasted image 20261226234800.png",
     "docs/admin/endpoints/Vendor-specific tutorials/grandstream/ucm/Pasted image 20261226234624.png",
     "docs/admin/endpoints/Vendor-specific tutorials/freepbx/siptrunk.md",
@@ -275,32 +291,16 @@
     "docs/admin/endpoints/siptrunks/compatibility-providers.md",
     "docs/admin/endpoints/siptrunks/compatibility-server.md",
     "docs/admin/endpoints/Vendor-specific tutorials/grandstream/ucm/chrome_xgkYpOqkXo.png",
-    "getting-started.md",
-    "Learn.md",
     "docs/admin/endpoints/Vendor-specific tutorials/grandstream/ucm/chrome_Br0u3RLvYO.png",
     "Discord_K7FsQWYCqG 2.png",
-    "Discord_K7FsQWYCqG 1.png",
-    "CONTRIBUTING.md",
-    "docs/admin/endpoints/Vendor-specific tutorials/3cx/siptrunk.md",
-    "docs/admin/endpoints/Vendor-specific tutorials/3cx/chrome_6rfgaOkgWZ.png",
-    "docs/admin/endpoints/Vendor-specific tutorials/grandstream/ucm.md",
     "docs/admin/endpoints/Vendor-specific tutorials/grandstream/ucm",
     "docs/admin/endpoints/Vendor-specific tutorials/grandstream",
-    "docs/features/messages/creating/markdown-formatting.md",
-    "docs/features/messages/creating/variables.md",
-    "docs/admin/endpoints/sip-consoles.md",
-    "docs/admin/endpoints/managing-endpoints.md",
-    "docs/admin/endpoints/multicast-rtp.md",
-    "docs/admin/endpoints/phone-keys.md",
-    "docs/admin/endpoints/phone-provisioning.md",
-    "docs/admin/endpoints/http-requests.md",
     "docs/admin/howto",
     "docs/admin/endpoints/Vendor-specific tutorials/sangoma/d-series",
     "docs/admin/endpoints/Vendor-specific tutorials/sangoma",
     "docs/user/account",
     "docs/features/paging",
     "docs/features/messages/sending",
-    "docs/features/calls",
     "Untitled 1.canvas",
     "Untitled.canvas"
   ]
