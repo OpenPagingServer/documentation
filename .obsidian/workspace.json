@@ -76,12 +76,17 @@
             "id": "2664c5fd9c32a46d",
             "type": "leaf",
             "state": {
-              "type": "image",
+              "type": "markdown",
               "state": {
-                "file": "docs/admin/endpoints/Vendor-specific tutorials/sangoma/chrome_7gaJv1iGxC.png"
+                "file": "docs/admin/endpoints/Vendor-specific tutorials/sangoma/epmmulticast.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
-              "icon": "lucide-image",
-              "title": "chrome_7gaJv1iGxC"
+              "icon": "lucide-file",
+              "title": "epmmulticast"
             }
           }
         ],
@@ -160,7 +165,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "docs/admin/endpoints/Vendor-specific tutorials/sangoma/chrome_7gaJv1iGxC.png",
+                "file": "docs/admin/endpoints/Vendor-specific tutorials/sangoma/epmmulticast.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -248,12 +253,12 @@
       "bases:Create new base": false
     }
   },
-  "active": "700d96059c359fe0",
+  "active": "2664c5fd9c32a46d",
   "lastOpenFiles": [
+    "docs/admin/endpoints/Vendor-specific tutorials/sangoma/chrome_7gaJv1iGxC.png",
     "docs/admin/endpoints/Vendor-specific tutorials/sangoma/chrome_qqAfVYPBq9.png",
     "docs/admin/endpoints/Vendor-specific tutorials/sangoma/epmmulticast.md",
     "docs/admin/endpoints/Vendor-specific tutorials/sangoma/mulitcast.md",
-    "docs/admin/endpoints/Vendor-specific tutorials/sangoma/chrome_7gaJv1iGxC.png",
     "docs/admin/endpoints/Vendor-specific tutorials/cisco/enterprise/cucm.md",
     "docs/admin/endpoints/Vendor-specific tutorials/cisco/enterprise/index.md",
     "docs/admin/endpoints/Vendor-specific tutorials/Untitled.md",

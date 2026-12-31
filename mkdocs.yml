@@ -135,6 +135,8 @@ nav:
                     - Connecting via SIP Trunk: admin/endpoints/Vendor-specific tutorials/grandstream/ucm/siptrunk.md
               - Polycom:
                   - Overview: admin/endpoints/Vendor-specific tutorials/polycom/overview.md
+              - Sangoma/Digium:
+                  - Multicast Address in FreePBX Endpoint Manager: admin/endpoints/Vendor-specific tutorials/sangoma/epmmulticast.md
               - Yealink:
                   - Overview: admin/endpoints/Vendor-specific tutorials/yealink/overview.md
                   - Setting up Push XML: admin/endpoints/Vendor-specific tutorials/yealink/pushxml.md
