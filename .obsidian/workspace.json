@@ -78,7 +78,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "docs/admin/endpoints/Vendor-specific tutorials/grandstream/ucm/siptrunk.md",
+                "file": "docs/admin/endpoints/Vendor-specific tutorials/cisco/enterprise/cucm.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -86,7 +86,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "siptrunk"
+              "title": "cucm"
             }
           }
         ],
@@ -165,7 +165,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "docs/admin/endpoints/Vendor-specific tutorials/grandstream/ucm/siptrunk.md",
+                "file": "docs/admin/endpoints/Vendor-specific tutorials/cisco/enterprise/cucm.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -255,7 +255,18 @@
   },
   "active": "2664c5fd9c32a46d",
   "lastOpenFiles": [
+    "docs/admin/endpoints/Vendor-specific tutorials/cisco/enterprise/index.md",
+    "docs/admin/endpoints/Vendor-specific tutorials/sangoma/epmmulticast.md",
+    "docs/admin/endpoints/Vendor-specific tutorials/Untitled.md",
+    "docs/admin/endpoints/Vendor-specific tutorials/sangoma",
+    "docs/admin/endpoints/Vendor-specific tutorials/freepbx/chrome_2bKT08zGlE.png",
+    "docs/admin/endpoints/Vendor-specific tutorials/grandstream/ucm/siptrunk.md",
+    "docs/admin/endpoints/Vendor-specific tutorials/grandstream/ucm/Pasted image 20261226234800.png",
     "docs/admin/endpoints/Vendor-specific tutorials/grandstream/ucm/Pasted image 20261226234624.png",
+    "docs/admin/endpoints/Vendor-specific tutorials/freepbx/siptrunk.md",
+    "docs/admin/endpoints/service-monitors.md",
+    "docs/admin/endpoints/siptrunks/compatibility-providers.md",
+    "docs/admin/endpoints/siptrunks/compatibility-server.md",
     "docs/admin/endpoints/Vendor-specific tutorials/grandstream/ucm/chrome_xgkYpOqkXo.png",
     "getting-started.md",
     "Learn.md",
@@ -263,12 +274,8 @@
     "Discord_K7FsQWYCqG 2.png",
     "Discord_K7FsQWYCqG 1.png",
     "CONTRIBUTING.md",
-    "docs/admin/endpoints/Vendor-specific tutorials/grandstream/ucm/siptrunk.md",
-    "docs/admin/endpoints/Vendor-specific tutorials/freepbx/siptrunk.md",
-    "docs/admin/endpoints/Vendor-specific tutorials/grandstream/ucm/Pasted image 20261226234800.png",
     "docs/admin/endpoints/Vendor-specific tutorials/3cx/siptrunk.md",
     "docs/admin/endpoints/Vendor-specific tutorials/3cx/chrome_6rfgaOkgWZ.png",
-    "docs/admin/endpoints/service-monitors.md",
     "docs/admin/endpoints/Vendor-specific tutorials/grandstream/ucm.md",
     "docs/admin/endpoints/Vendor-specific tutorials/grandstream/ucm",
     "docs/admin/endpoints/Vendor-specific tutorials/grandstream",
@@ -286,20 +293,14 @@
     "docs/introduction/whatis.md",
     "docs/admin/howto",
     "docs/forbusiness/hardwarevendors.md",
-    "docs/forbusiness/welcome.md",
-    "docs/community/forums.md",
-    "docs/demo/index.md",
     "docs/assets/images/logo.png",
     "docs/admin/endpoints/Vendor-specific tutorials/sangoma/d-series",
     "docs/admin/endpoints/Vendor-specific tutorials/sangoma",
-    "docs/admin/identity/federation.md",
     "docs/admin/login/loginpagewithbanner.png",
     "docs/user/account",
     "docs/features/paging",
     "docs/features/messages/sending",
     "docs/features/calls",
-    "docs/features/broadcasts",
-    "docs/admin/endpoints/Vendor-specific tutorials/freepbx/Pasted image 20261215121936.png",
     "Untitled 1.canvas",
     "Untitled.canvas"
   ]

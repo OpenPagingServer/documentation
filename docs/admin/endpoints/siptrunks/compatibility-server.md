@@ -41,12 +41,13 @@ This list only includes servers which have been tested.
 ## Grandstream
 
 
-| Product | Status                  |
-| ------- | ----------------------- |
-| UCM6301 | **Working as intended** |
-| UCM6302 | **Working as intended** |
-| UCM6304 | **Working as intended** |
-| UCM6308 | **Working as intended** |
+| Product     | Status                  |     |
+| ----------- | ----------------------- | --- |
+| UCM6301     | **Working as intended** |     |
+| UCM6302     | **Working as intended** |     |
+| UCM6304     | **Working as intended** |     |
+| UCM6308     | **Working as intended** |     |
+| SoftwareUCM | **Working as intended** |     |
 
 ## MYVOIPAPP
 

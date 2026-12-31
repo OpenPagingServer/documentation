@@ -22,18 +22,15 @@ This is only a known list of providers. Just because a provider is not listed do
 The Open Paging Server Project nor its partners or staff does not endorse any provider listed on this page. **Listed providers do not inherently sponsor or support the project.**
 
 
-| Provider                                                    | Status                  | Notes                                                                       |
-| ----------------------------------------------------------- | ----------------------- | --------------------------------------------------------------------------- |
-| [8x8](https://www.8x8.com/)                                 | **Untested**            |                                                                             |
-| [BulkVS](https://www.bulkvs.com/)                           | **Working as intended** |                                                                             |
-| [CallCentric](https://www.callcentric.com/)                 | **Working as intended** | No early media support between internal extensions: may not hear intercepts |
-| [Cooperative Computing Alliance](https://coopalliance.org/) | **Untested**            | **TLS Required**                                                            |
-| [CSP Community Phone System](https://www.pbx.csptech.org/)  | **Supported**           |                                                                             |
-| [CSPNet](https://csptech.org/cspnet/)                       | **Supported**           |                                                                             |
-| [Ooma Business](https://www.ooma.com/business-voip/)        | **Untested**            |                                                                             |
-| [SIPcord](https://sipcord.net/)                             | **Working as intended** | No early media support: may not hear intercepts                             |
-| [Telnyx](https://telnyx.com/)                               | **Untested**            |                                                                             |
-| [VoIP.ms](https://voip.ms/)                                 | **Working as intended** | No early media support between internal extensions: may not hear intercepts |
-| [Vonage](https://www.vonage.com/)                           | **Untested**            |                                                                             |
-| [Zoho](https://www.zoho.com/voice/)                         | **Untested**            |                                                                             |
-| [Zoom Phone](https://www.zoom.com/en/products/voip-phone/)  | **Untested**            |                                                                             |
+| Provider                                                   | Status                  | Notes                                                                       |
+| ---------------------------------------------------------- | ----------------------- | --------------------------------------------------------------------------- |
+| [8x8](https://www.8x8.com/)                                | **Untested**            |                                                                             |
+| [BulkVS](https://www.bulkvs.com/)                          | **Working as intended** |                                                                             |
+| [CallCentric](https://www.callcentric.com/)                | **Working as intended** | No early media support between internal extensions: may not hear intercepts |
+| [Ooma Business](https://www.ooma.com/business-voip/)       | **Untested**            |                                                                             |
+| [SIPcord](https://sipcord.net/)                            | **Working as intended** | No early media support: may not hear intercepts                             |
+| [Telnyx](https://telnyx.com/)                              | **Untested**            |                                                                             |
+| [VoIP.ms](https://voip.ms/)                                | **Working as intended** | No early media support between internal extensions: may not hear intercepts |
+| [Vonage](https://www.vonage.com/)                          | **Untested**            |                                                                             |
+| [Zoho](https://www.zoho.com/voice/)                        | **Untested**            |                                                                             |
+| [Zoom Phone](https://www.zoom.com/en/products/voip-phone/) | **Untested**            |                                                                             |

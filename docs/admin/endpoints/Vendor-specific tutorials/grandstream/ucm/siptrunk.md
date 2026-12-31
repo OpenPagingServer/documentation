@@ -1,6 +1,6 @@
 # Connecting Grandstream UCM with Open Paging Server using SIP Trunk
 
-You can use a SIP trunk to dial Open Paging Server from your Grandstream phone system and receive pages on your phones. Allowing for advanced mass notification functionally. 
+You can use a SIP trunk to dial Open Paging Server from your Grandstream phone system and receive broadcasts on your phones. Allowing for advanced mass notification functionally. 
 
 ## Creating Trunk in Open Paging Server
 
@@ -108,6 +108,14 @@ You can send your broadcasts through UCM rather than directly to your phones for
  Go to `Manage Endpoints` > `+` > `SIP Trunks` > `Outbound Dial`. Set the trunk as your UCM trunk and set your destination. You can either add a Outbound Dial endpoint for each of your extensions then add them to OPS groups, or use page groups. For numbers that auto-answer, ensure you are using `Page` mode.
  
  If you are adding tons of extensions at once, use the bulk add feature.
+ 
+## Sending Audio Using Multicast RTP
+
+### Directly via Open Paging Server
+
+If you would like to send audio directly from Open Paging Server to the phones, you can create multicast RTP stream(s) in Open Paging Server then configure the phones remotely to listen to those streams. 
+### Via UCM
+
 
 ## Troubleshooting
 
