@@ -3,6 +3,7 @@ site_url: https://docs.openpagingserver.org
 
 theme:
   name: material
+  custom_dir: overrides
   palette:
     - media: "(prefers-color-scheme)"
       toggle:
@@ -23,7 +24,7 @@ theme:
 
   logo: assets/images/logo.png
   favicon: assets/images/logo.png
-
+  
 extra_css:
   - stylesheets/extra.css
 

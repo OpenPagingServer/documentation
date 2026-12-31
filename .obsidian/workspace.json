@@ -255,6 +255,10 @@
   },
   "active": "2664c5fd9c32a46d",
   "lastOpenFiles": [
+    "overrides/main.html",
+    "overrides/New Text Document.txt",
+    "overrides",
+    "New folder",
     "docs/admin/endpoints/Vendor-specific tutorials/anetd/removingfromoldserver.md",
     "docs/admin/endpoints/Vendor-specific tutorials/anetd/overview.md",
     "docs/admin/endpoints/Vendor-specific tutorials/anetd/multicast.md",
@@ -289,7 +293,6 @@
     "docs/admin/endpoints/Vendor-specific tutorials/freepbx/siptrunk.md",
     "docs/admin/endpoints/service-monitors.md",
     "docs/admin/endpoints/siptrunks/compatibility-providers.md",
-    "docs/admin/endpoints/siptrunks/compatibility-server.md",
     "docs/admin/endpoints/Vendor-specific tutorials/grandstream/ucm/chrome_xgkYpOqkXo.png",
     "docs/admin/endpoints/Vendor-specific tutorials/grandstream/ucm/chrome_Br0u3RLvYO.png",
     "Discord_K7FsQWYCqG 2.png",
@@ -298,9 +301,6 @@
     "docs/admin/howto",
     "docs/admin/endpoints/Vendor-specific tutorials/sangoma/d-series",
     "docs/admin/endpoints/Vendor-specific tutorials/sangoma",
-    "docs/user/account",
-    "docs/features/paging",
-    "docs/features/messages/sending",
     "Untitled 1.canvas",
     "Untitled.canvas"
   ]
