@@ -10,7 +10,7 @@ If UCM can reach Open Paging Server directly, use `Inbound-Authenticated SIP Tru
 
 Set a username and password to be used in UCM, and click `Add`.
 
-![[Pasted image 20261226234624.png]]
+![](Pasted%20image%2020261226234624.png)
 
 ## Creating Trunk in UCM
 
@@ -18,7 +18,7 @@ Set a username and password to be used in UCM, and click `Add`.
 
 In the UCM dashboard, go to `Extension/Trunk` > `VoIP Trunks` > `Add SIP Trunk`.
 
-![[chrome_xgkYpOqkXo.png]]
+![](chrome_xgkYpOqkXo.png)
 
 Under `Type`, select `Register SIP Trunk`. 
 
@@ -34,7 +34,7 @@ Enter the `Username` and `Password` from OPS.
 
 When done, click `Save` then `Apply Changes`. The trunk may take a few seconds to register and will show `Registered` with a blue dot under status.
 
-![[chrome_Br0u3RLvYO.png]]
+![](chrome_Br0u3RLvYO.png)
 
 
 ### Outbound Route

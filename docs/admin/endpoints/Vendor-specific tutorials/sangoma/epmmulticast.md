@@ -8,11 +8,11 @@ PCMU, PCMA, and G722 streams are supported on these phones. Your stream must be 
 
 In your template, go to the `Options` tab and set `Multicast Enable` to `Enable`. And set `Multicast Address` to your Address:Port of your stream in Open Paging Server. When done, apply.
 
-![[chrome_7gaJv1iGxC.png]]
+![](chrome_7gaJv1iGxC.png)
 ## D & P Series Phones
 
 In your template, go to the `Multicast` tab and click `Enable`.  Under listener, set a name, and the IP address and port of multicast stream in Open Paging Server. Keep the other settings the same. Do not add to Broadcast unless you'd like users to be able to directly broadcast on the address. When done, apply.
 
-![[chrome_qqAfVYPBq9.png]]
+![](chrome_qqAfVYPBq9.png)
 
 
