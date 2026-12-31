@@ -76,17 +76,12 @@
             "id": "2664c5fd9c32a46d",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "image",
               "state": {
-                "file": "docs/admin/endpoints/Vendor-specific tutorials/cisco/enterprise/cucm.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
+                "file": "docs/admin/endpoints/Vendor-specific tutorials/sangoma/chrome_7gaJv1iGxC.png"
               },
-              "icon": "lucide-file",
-              "title": "cucm"
+              "icon": "lucide-image",
+              "title": "chrome_7gaJv1iGxC"
             }
           }
         ],
@@ -165,7 +160,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "docs/admin/endpoints/Vendor-specific tutorials/cisco/enterprise/cucm.md",
+                "file": "docs/admin/endpoints/Vendor-specific tutorials/sangoma/chrome_7gaJv1iGxC.png",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -253,10 +248,14 @@
       "bases:Create new base": false
     }
   },
-  "active": "2664c5fd9c32a46d",
+  "active": "700d96059c359fe0",
   "lastOpenFiles": [
-    "docs/admin/endpoints/Vendor-specific tutorials/cisco/enterprise/index.md",
+    "docs/admin/endpoints/Vendor-specific tutorials/sangoma/chrome_qqAfVYPBq9.png",
     "docs/admin/endpoints/Vendor-specific tutorials/sangoma/epmmulticast.md",
+    "docs/admin/endpoints/Vendor-specific tutorials/sangoma/mulitcast.md",
+    "docs/admin/endpoints/Vendor-specific tutorials/sangoma/chrome_7gaJv1iGxC.png",
+    "docs/admin/endpoints/Vendor-specific tutorials/cisco/enterprise/cucm.md",
+    "docs/admin/endpoints/Vendor-specific tutorials/cisco/enterprise/index.md",
     "docs/admin/endpoints/Vendor-specific tutorials/Untitled.md",
     "docs/admin/endpoints/Vendor-specific tutorials/sangoma",
     "docs/admin/endpoints/Vendor-specific tutorials/freepbx/chrome_2bKT08zGlE.png",
@@ -289,14 +288,9 @@
     "docs/admin/endpoints/phone-provisioning.md",
     "docs/admin/endpoints/http-requests.md",
     "docs/admin/endpoints/sip-atas.md",
-    "docs/admin/howto/pagingtones.md",
-    "docs/introduction/whatis.md",
     "docs/admin/howto",
-    "docs/forbusiness/hardwarevendors.md",
-    "docs/assets/images/logo.png",
     "docs/admin/endpoints/Vendor-specific tutorials/sangoma/d-series",
     "docs/admin/endpoints/Vendor-specific tutorials/sangoma",
-    "docs/admin/login/loginpagewithbanner.png",
     "docs/user/account",
     "docs/features/paging",
     "docs/features/messages/sending",
